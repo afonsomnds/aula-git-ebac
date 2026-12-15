@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Afonso
+-Profissão: Designer
+-Cidade: Porto, PT
+-O que faz nas horas vagas: Estudo para mudar de carreira
+-Feedback sobre o curso Qualidade de Software: Bom curso tanto para quem já tem alguma experiência na área, como para que ainda não tem.
+-Feedback sobre a plataforma de estudo da EBAC: Fácil de nevegar.
 
 Obrigado!!!
 
